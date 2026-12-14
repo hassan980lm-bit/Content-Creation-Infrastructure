@@ -53,6 +53,8 @@ rea-video decompose ref.mp4 -o out/ref --lang en
 
 بنستخدمها لما نحتاج خط إنتاج كامل: سكريبت، تعليق صوتي، فوتر، مونتاج، وتتر، كله بأمر واحد للمساعد.
 
+الوصفة الكاملة اللي مشينا عليها خطوة بخطوة (تجهيز، صوت، فوتر، موسيقى، تتر، مكس، تركيب، وتعامُل مع فشل الذاكرة في آخر مرحلة): [`openmontage-recipe.md`](openmontage-recipe.md).
+
 ```bash
 git clone --depth 1 https://github.com/OpenMontageInc/OpenMontage && cd OpenMontage
 python3 -m venv .venv && source .venv/bin/activate
